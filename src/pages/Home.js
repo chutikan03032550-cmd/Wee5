@@ -1,11 +1,15 @@
-export function Homepages(){
-    document.querySelector('#app').innerHTML = `
-<h1 class="text-3xl font-bold">หน้าแรก</h1>
-<p class="mt-2 text-slate-600">ยินดีต้อนรับ</p>
-<a href="/profile"
-class="mt-6 inline-block rounded-lg
-bg-sky-700 px-6 py-3 text-white">
-ไปหน้าโปรไฟล์
-</a>
-`
+import { Link } from "react-router-dom";
+
+function Home() {
+  return (
+    <div style={{ padding: "20px" }}>
+      <h1>ร้านกระเป๋าบ้านๆ</h1>
+      <p>ขายกระเป๋าแบบเรียบง่าย</p>
+      <Link to="/products">
+        <button>ไปหน้าสินค้า</button>
+      </Link>
+    </div>
+  );
 }
+
+export default Home;
