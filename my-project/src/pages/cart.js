@@ -8,4 +8,4 @@ function cart() {
   );
 }
 
-export default cartart;
+export default cart;

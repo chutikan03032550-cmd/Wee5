@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-function Home() {
+function home() {
   return (
     <div style={{ padding: "20px" }}>
       <h1>ร้านกระเป๋าบ้านๆ</h1>
@@ -12,4 +12,4 @@ function Home() {
   );
 }
 
-export default Home;
+export default home;
